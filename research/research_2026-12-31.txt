@@ -1,0 +1,274 @@
+SHADOW RESEARCH - nothing here was traded. Same 3R / 12-candle exit for every setup, ATM + gap filters applied,
+every signal counted per option (no one-trade-per-day cap), so n is bigger than the real trade count.
+Signals inside the 10:35-13:00 window ARE included here (v3 skips them); see the 'midday' split.
+Data: research days (screenshot-derived, for discovery) + 30 live day(s) (exact candles, for verification).
+
+Gap filter in this report: recover (recover = v4: restriction lifted once the gap is recovered within the first hour)
+
+ALL SIGNALS (both data sets)
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           575  119  403   53    21%    0.01     5.2
+H1 v3 + min size                          230   46  159   25    20%   -0.04    -8.1
+H2 touch EMA10 now                        514   99  364   51    19%   -0.04   -18.8
+H3 long wick (40%)                        239   49  165   25    21%    0.01     2.7
+H4 small hammer                          1013  203  724   86    20%   -0.03   -29.4
+H5 strict                                  94   15   68   11    16%   -0.25   -23.8
+H6 no hammer (baseline)                  2047  474 1393  180    23%    0.09   177.7
+H7 classic hammer                          98   17   70   11    17%   -0.02    -2.1
+H8 classic, any colour                    129   26   91   12    20%    0.03     3.3
+H9 classic (wick 40%)                     190   36  135   19    19%    0.00     0.2
+I1 option only, near cross                 17    3   11    3    18%    0.06     1.0
+I2 option+index, near cross                 4    0    1    3     0%    0.51     2.0
+I3 option+index, any time                  16    4    6    6    25%    0.55     8.8
+I4 option+index, near cross, wide stop      4    0    0    4     0%    0.30     1.2
+I5 option only, any time                   42   11   22    9    26%    0.49    20.7
+I6 option+index(any size), any time        19    5    8    6    26%    0.51     9.8
+P1 H1 + float<0.5 (old-trend = log flag)  210   43  148   19    20%   -0.03    -6.0
+
+ONLY RESEARCH DAYS
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                            44   15   28    1    34%    0.40    17.8
+H1 v3 + min size                           16    6    9    1    38%    0.61     9.8
+H2 touch EMA10 now                         36   10   25    1    28%    0.16     5.8
+H3 long wick (40%)                         18    9    9    0    50%    1.00    18.0
+H4 small hammer                            68   23   40    5    34%    0.49    33.5
+H5 strict                                   6    3    3    0    50%    1.00     6.0
+H6 no hammer (baseline)                   133   42   82    9    32%    0.38    50.3
+H7 classic hammer                           7    2    4    1    29%    0.59     4.1
+H8 classic, any colour                     11    3    7    1    27%    0.37     4.1
+H9 classic (wick 40%)                      15    6    8    1    40%    0.81    12.1
+I1 option only, near cross                  2    0    2    0     0%   -1.00    -2.0
+I2 option+index, near cross                 1    0    1    0     0%   -1.00    -1.0
+I3 option+index, any time                   2    1    1    0    50%    1.00     2.0
+I4 option+index, near cross, wide stop      1    0    0    1     0%    0.15     0.2
+I5 option only, any time                    4    2    2    0    50%    1.00     4.0
+I6 option+index(any size), any time         3    2    1    0    67%    1.67     5.0
+P1 H1 + float<0.5 (old-trend = log flag)   13    5    7    1    38%    0.68     8.8
+
+ONLY LIVE DAYS
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           531  104  375   52    20%   -0.02   -12.6
+H1 v3 + min size                          214   40  150   24    19%   -0.08   -17.9
+H2 touch EMA10 now                        478   89  339   50    19%   -0.05   -24.6
+H3 long wick (40%)                        221   40  156   25    18%   -0.07   -15.3
+H4 small hammer                           945  180  684   81    19%   -0.07   -62.9
+H5 strict                                  88   12   65   11    14%   -0.34   -29.8
+H6 no hammer (baseline)                  1914  432 1311  171    23%    0.07   127.4
+H7 classic hammer                          91   15   66   10    16%   -0.07    -6.2
+H8 classic, any colour                    118   23   84   11    19%   -0.01    -0.8
+H9 classic (wick 40%)                     175   30  127   18    17%   -0.07   -11.9
+I1 option only, near cross                 15    3    9    3    20%    0.20     3.0
+I2 option+index, near cross                 3    0    0    3     0%    1.01     3.0
+I3 option+index, any time                  14    3    5    6    21%    0.48     6.8
+I4 option+index, near cross, wide stop      3    0    0    3     0%    0.34     1.0
+I5 option only, any time                   38    9   20    9    24%    0.44    16.7
+I6 option+index(any size), any time        16    3    7    6    19%    0.30     4.8
+P1 H1 + float<0.5 (old-trend = log flag)  197   38  141   18    19%   -0.07   -14.8
+
+OUTSIDE 10:35-13:00 (what v3 could actually take)
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           299   47  217   35    16%   -0.13   -39.3
+H1 v3 + min size                          129   21   93   15    16%   -0.19   -24.2
+H2 touch EMA10 now                        264   39  192   33    15%   -0.16   -41.3
+H3 long wick (40%)                        117   18   82   17    15%   -0.10   -11.7
+H4 small hammer                           502   90  356   56    18%   -0.05   -27.4
+H5 strict                                  46    4   36    6     9%   -0.54   -24.7
+H6 no hammer (baseline)                   995  207  678  110    21%    0.03    25.3
+H7 classic hammer                          58    8   41    9    14%   -0.06    -3.5
+H8 classic, any colour                     77   12   55   10    16%   -0.08    -6.1
+H9 classic (wick 40%)                      97   16   65   16    16%    0.07     6.9
+I1 option only, near cross                  7    0    6    1     0%   -0.59    -4.1
+I2 option+index, near cross                 2    0    1    1     0%    0.45     0.9
+I3 option+index, any time                   6    1    4    1    17%    0.15     0.9
+I4 option+index, near cross, wide stop      2    0    0    2     0%    0.40     0.8
+I5 option only, any time                   17    2   14    1    12%   -0.36    -6.1
+I6 option+index(any size), any time         7    2    4    1    29%    0.56     3.9
+P1 H1 + float<0.5 (old-trend = log flag)  115   18   82   15    16%   -0.19   -22.2
+
+INSIDE 10:35-13:00 (blocked in v3)
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           276   72  186   18    26%    0.16    44.5
+H1 v3 + min size                          101   25   66   10    25%    0.16    16.1
+H2 touch EMA10 now                        250   60  172   18    24%    0.09    22.5
+H3 long wick (40%)                        122   31   83    8    25%    0.12    14.4
+H4 small hammer                           511  113  368   30    22%   -0.00    -2.0
+H5 strict                                  48   11   32    5    23%    0.02     0.9
+H6 no hammer (baseline)                  1052  267  715   70    25%    0.14   152.4
+H7 classic hammer                          40    9   29    2    22%    0.04     1.4
+H8 classic, any colour                     52   14   36    2    27%    0.18     9.4
+H9 classic (wick 40%)                      93   20   70    3    22%   -0.07    -6.6
+I1 option only, near cross                 10    3    5    2    30%    0.51     5.1
+I2 option+index, near cross                 2    0    0    2     0%    0.57     1.1
+I3 option+index, any time                  10    3    2    5    30%    0.79     7.9
+I4 option+index, near cross, wide stop      2    0    0    2     0%    0.19     0.4
+I5 option only, any time                   25    9    8    8    36%    1.07    26.8
+I6 option+index(any size), any time        12    3    4    5    25%    0.49     5.9
+P1 H1 + float<0.5 (old-trend = log flag)   95   25   66    4    26%    0.17    16.2
+
+INDEX HAS MOVED LITTLE (<0.20% since the trend began) - early/first leg
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           216   34  150   32    16%   -0.08   -18.1
+H1 v3 + min size                           82   12   60   10    15%   -0.30   -24.4
+H2 touch EMA10 now                        202   33  137   32    16%   -0.04    -8.1
+H3 long wick (40%)                         77    9   54   14    12%   -0.21   -16.4
+H4 small hammer                           361   59  258   44    16%   -0.11   -40.3
+H5 strict                                  36    4   28    4    11%   -0.52   -18.7
+H6 no hammer (baseline)                   684  148  453   83    22%    0.08    57.9
+H7 classic hammer                          51    9   38    4    18%   -0.14    -7.2
+H8 classic, any colour                     60   12   44    4    20%   -0.07    -4.2
+H9 classic (wick 40%)                      79   12   61    6    15%   -0.21   -16.9
+I1 option only, near cross                 10    0    8    2     0%   -0.69    -6.9
+I2 option+index, near cross                 3    0    1    2     0%    0.04     0.1
+I3 option+index, any time                   3    0    1    2     0%    0.04     0.1
+I4 option+index, near cross, wide stop      3    0    0    3     0%    0.18     0.5
+I5 option only, any time                   13    0   11    2     0%   -0.76    -9.9
+I6 option+index(any size), any time         5    0    3    2     0%   -0.37    -1.9
+P1 H1 + float<0.5 (old-trend = log flag)   77   12   55   10    16%   -0.25   -19.4
+
+INDEX HAS MOVED A LOT (>=0.20%) - later legs
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           359   85  253   21    24%    0.06    23.3
+H1 v3 + min size                          148   34   99   15    23%    0.11    16.3
+H2 touch EMA10 now                        312   66  227   19    21%   -0.03   -10.7
+H3 long wick (40%)                        162   40  111   11    25%    0.12    19.0
+H4 small hammer                           652  144  466   42    22%    0.02    11.0
+H5 strict                                  58   11   40    7    19%   -0.09    -5.1
+H6 no hammer (baseline)                  1363  326  940   97    24%    0.09   119.8
+H7 classic hammer                          47    8   32    7    17%    0.11     5.1
+H8 classic, any colour                     69   14   47    8    20%    0.11     7.5
+H9 classic (wick 40%)                     111   24   74   13    22%    0.15    17.1
+I1 option only, near cross                  7    3    3    1    43%    1.13     7.9
+I2 option+index, near cross                 1    0    0    1     0%    1.90     1.9
+I3 option+index, any time                  13    4    5    4    31%    0.67     8.6
+I4 option+index, near cross, wide stop      1    0    0    1     0%    0.66     0.7
+I5 option only, any time                   29   11   11    7    38%    1.05    30.6
+I6 option+index(any size), any time        14    5    5    4    36%    0.83    11.6
+P1 H1 + float<0.5 (old-trend = log flag)  133   31   93    9    23%    0.10    13.4
+
+OPTION ALREADY UP >=50% since its trend began
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           112   28   69   15    25%    0.25    27.7
+H1 v3 + min size                           48    9   31    8    19%   -0.07    -3.5
+H2 touch EMA10 now                         92   19   60   13    21%    0.07     6.6
+H3 long wick (40%)                         52    9   34    9    17%    0.04     2.0
+H4 small hammer                           221   45  146   30    20%    0.05    10.6
+H5 strict                                  17    0   11    6     0%   -0.66   -11.2
+H6 no hammer (baseline)                   450   82  321   47    18%   -0.08   -36.0
+H7 classic hammer                          14    1   10    3     7%   -0.27    -3.7
+H8 classic, any colour                     21    4   14    3    19%    0.06     1.3
+H9 classic (wick 40%)                      29    2   20    7     7%   -0.17    -5.0
+I3 option+index, any time                   9    3    3    3    33%    0.64     5.7
+I5 option only, any time                   15    3    6    6    20%    0.64     9.7
+I6 option+index(any size), any time         9    3    3    3    33%    0.64     5.7
+P1 H1 + float<0.5 (old-trend = log flag)   38    6   30    2    16%   -0.30   -11.4
+
+OPTION UP <50%
+setup                                       n  win stop time   win%    avgR    sumR
+H0 v3 (current)                           463   91  334   38    20%   -0.05   -22.5
+H1 v3 + min size                          182   37  128   17    20%   -0.03    -4.6
+H2 touch EMA10 now                        422   80  304   38    19%   -0.06   -25.5
+H3 long wick (40%)                        187   40  131   16    21%    0.00     0.7
+H4 small hammer                           792  158  578   56    20%   -0.05   -40.0
+H5 strict                                  77   15   57    5    19%   -0.16   -12.6
+H6 no hammer (baseline)                  1597  392 1072  133    25%    0.13   213.7
+H7 classic hammer                          84   16   60    8    19%    0.02     1.6
+H8 classic, any colour                    108   22   77    9    20%    0.02     2.0
+H9 classic (wick 40%)                     161   34  115   12    21%    0.03     5.2
+I1 option only, near cross                 17    3   11    3    18%    0.06     1.0
+I2 option+index, near cross                 4    0    1    3     0%    0.51     2.0
+I3 option+index, any time                   7    1    3    3    14%    0.43     3.0
+I4 option+index, near cross, wide stop      4    0    0    4     0%    0.30     1.2
+I5 option only, any time                   27    8   16    3    30%    0.41    11.0
+I6 option+index(any size), any time        10    2    5    3    20%    0.40     4.0
+P1 H1 + float<0.5 (old-trend = log flag)  172   37  118   17    22%    0.03     5.4
+
+BEST TIME OF DAY (R per trade, same 3R / 12-candle exit)
+(signal candle start time, 30-min buckets; one row per option signal; * = fewer than 10 signals, treat as noise)
+
+H0 v3 hammer
+time    |    n  win%   avgR    sumR |    n  win%   avgR |    n  win%   avgR
+        | ALL DAYS                  | research days     | live days        
+09:15   |   15   13%   0.03     0.5 |    5   40%   0.60 |   10    0%  -0.25
+09:45   |   54   19%   0.26    14.0 |    2    0%  -1.00 |   52   19%   0.31
+10:15   |   83   27%   0.52    43.0 |    3   33%   0.33 |   80   26%   0.53
+10:45   |   63   24%   0.02     1.0 |    1    0%   0.79 |   62   24%   0.00
+11:15   |   42   24%  -0.05    -2.0 |    7   14%  -0.43 |   35   26%   0.03
+11:45   |   46   39%   0.57    26.0 |    4   25%   0.00 |   42   40%   0.62
+12:15   |   52   13%  -0.35   -18.1 |    0    0%   0.00 |   52   13%  -0.35
+12:45   |   70   27%   0.26    17.9 |    5   60%   1.40 |   65   25%   0.17
+13:15   |   49   10%  -0.59   -29.0 |    4   50%   1.00 |   45    7%  -0.73
+13:45   |   47   11%  -0.48   -22.7 |    7   29%   0.14 |   40    8%  -0.59
+14:15   |   46    9%  -0.61   -28.0 |    4   25%   0.00 |   42    7%  -0.67
+14:45   |    8   25%   0.33     2.7*|    2  100%   3.00 |    6    0%  -0.55
+
+H6 no-hammer baseline (EMA conditions only)
+time    |    n  win%   avgR    sumR |    n  win%   avgR |    n  win%   avgR
+        | ALL DAYS                  | research days     | live days        
+09:15   |   88   18%  -0.08    -7.4 |    7   29%   0.14 |   81   17%  -0.10
+09:45   |  171   26%   0.31    52.9 |   12   42%   0.67 |  159   25%   0.28
+10:15   |  229   28%   0.37    85.7 |   15   13%  -0.37 |  214   29%   0.43
+10:45   |  213   20%  -0.05    -9.7 |   10    0%  -0.62 |  203   21%  -0.02
+11:15   |  210   26%   0.08    16.9 |   16   44%   0.75 |  194   25%   0.03
+11:45   |  197   37%   0.56   109.4 |   10   10%   0.09 |  187   39%   0.58
+12:15   |  212   23%   0.00     0.2 |    9   11%  -0.56 |  203   24%   0.03
+12:45   |  204   19%  -0.02    -3.2 |    9   56%   1.22 |  195   17%  -0.07
+13:15   |  137   20%  -0.14   -18.5 |   12   42%   0.67 |  125   18%  -0.21
+13:45   |  198   16%  -0.16   -32.2 |   19   42%   0.85 |  179   13%  -0.27
+14:15   |  161   15%  -0.26   -41.9 |   12   33%   0.33 |  149   13%  -0.31
+14:45   |   27   30%   0.94    25.4 |    2  100%   3.00 |   25   24%   0.77
+
+ALL named formulas pooled
+time    |    n  win%   avgR    sumR |    n  win%   avgR |    n  win%   avgR
+        | ALL DAYS                  | research days     | live days        
+09:15   |  215   20%   0.20    43.5 |   28   43%   0.71 |  187   16%   0.13
+09:45   |  457   21%   0.29   133.4 |   24   46%   0.83 |  433   20%   0.26
+10:15   |  618   27%   0.40   249.2 |   34   21%  -0.12 |  584   27%   0.43
+10:45   |  573   19%  -0.12   -66.1 |   18    0%  -0.18 |  555   20%  -0.11
+11:15   |  460   22%  -0.11   -49.1 |   51   29%   0.18 |  409   21%  -0.14
+11:45   |  524   39%   0.63   330.0 |   27   15%  -0.08 |  497   40%   0.67
+12:15   |  554   20%  -0.06   -33.7 |   15   13%  -0.47 |  539   20%  -0.05
+12:45   |  573   21%   0.06    33.4 |   35   69%   1.74 |  538   18%  -0.05
+13:15   |  419   13%  -0.44  -185.1 |   35   46%   0.86 |  384   10%  -0.56
+13:45   |  531   16%  -0.23  -119.6 |   62   32%   0.54 |  469   13%  -0.33
+14:15   |  458   10%  -0.51  -231.6 |   40   22%  -0.10 |  418    9%  -0.54
+14:45   |   59   25%   0.68    40.0 |   11   82%   2.27 |   48   12%   0.31
+
+GRID - HAMMER FORMULAS (top 15)
+(ranked on research days, n>=8; the LIVE columns are the real test - a setup counts only if it also holds there)
+setup                                                |    n  win%   avgR |    n  win%   avgR
+g-ham classic wick50 bodymax35 uwmax20 touch6 sizeoff |    9   44%   1.12 |  128   16%  -0.13
+g-ham body30 clv75 wick40 touch6 sizeoff             |   18   50%   1.00 |  215   19%  -0.04
+g-ham body30 clv65 wick40 touch6 sizeoff             |   18   50%   1.00 |  221   18%  -0.07
+g-ham body30 clv60 wick40 touch6 sizeoff             |   18   50%   1.00 |  221   18%  -0.07
+g-ham body15 clv75 wick40 touch6 sizeoff             |   24   46%   0.96 |  329   18%  -0.06
+g-ham body15 clv65 wick40 touch6 sizeoff             |   27   44%   0.89 |  381   19%  -0.02
+g-ham body30 clv75 wick15 touch6 sizeon              |   16   38%   0.85 |  284   15%  -0.19
+g-ham body30 clv75 wick15 touch3 sizeon              |   16   38%   0.85 |  274   16%  -0.16
+g-ham body30 clv75 wick15 touch2 sizeon              |   16   38%   0.85 |  263   16%  -0.16
+g-ham body15 clv75 wick15 touch6 sizeon              |   16   38%   0.85 |  296   15%  -0.23
+g-ham body15 clv75 wick15 touch3 sizeon              |   16   38%   0.85 |  286   15%  -0.20
+g-ham body15 clv75 wick15 touch2 sizeon              |   16   38%   0.85 |  273   15%  -0.19
+g-ham body30 clv60 wick25 touch3 sizeon              |   13   38%   0.83 |  187   17%  -0.17
+g-ham body30 clv60 wick25 touch2 sizeon              |   13   38%   0.83 |  181   16%  -0.18
+g-ham body15 clv60 wick40 touch6 sizeoff             |   28   43%   0.82 |  390   19%  -0.05
+(93 of 140 setups had enough signals; with this many formulas a few will look good by luck)
+
+GRID - INSIDE-CANDLE SETUPS (top 15)
+(ranked on research days, n>=4; the LIVE columns are the real test - a setup counts only if it also holds there)
+setup                                                |    n  win%   avgR |    n  win%   avgR
+g-ins big1.2 small0.4 freshany opt stop-big          |    5   60%   1.40 |   20    5%  -0.13
+g-ins big1.2 small0.8 freshany opt+idx stop-big      |    5   40%   1.21 |   42   24%   0.35
+g-ins big1.2 small0.6 freshany opt+idx stop-big      |    5   40%   1.21 |   18    0%  -0.18
+g-ins big1.5 small0.8 freshany opt stop-inside       |    4   50%   1.00 |   53   26%   0.41
+g-ins big1.5 small0.8 fresh12 opt stop-inside        |    4   50%   1.00 |   39   28%   0.61
+g-ins big1.5 small0.6 freshany opt stop-inside       |    4   50%   1.00 |   38   24%   0.44
+g-ins big1.5 small0.6 fresh12 opt stop-inside        |    4   50%   1.00 |   26   23%   0.64
+g-ins big1.5 small0.8 freshany opt stop-big          |    5   20%   0.72 |   53   11%   0.07
+g-ins big1.5 small0.6 freshany opt stop-big          |    5   20%   0.72 |   38    3%  -0.08
+g-ins big1.2 small0.8 freshany opt stop-big          |   10   30%   0.66 |   85   21%   0.41
+g-ins big1.2 small0.6 freshany opt stop-big          |   10   30%   0.66 |   52    6%   0.06
+g-ins big1.2 small0.8 fresh12 opt stop-inside        |    6   33%   0.33 |   65   29%   0.46
+g-ins big1.2 small0.6 fresh12 opt stop-inside        |    6   33%   0.33 |   38   18%   0.23
+g-ins big1.2 small0.8 fresh6 opt stop-big            |    4   25%   0.29 |   47   34%   0.90
+g-ins big1.2 small0.6 fresh6 opt stop-big            |    4   25%   0.29 |   24   12%   0.47
+(23 of 144 setups had enough signals; with this many formulas a few will look good by luck)
